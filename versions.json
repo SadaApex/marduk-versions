@@ -7,7 +7,7 @@
         "forceUpdate": true,
         "platformOverrides": {
           "ios": {
-            "minSupportedVersion": "1.2.23+0",
+            "minSupportedVersion": "1.0.0+0",
             "latestVersion": "1.2.23+0",
             "storeUrl": "https://apps.apple.com/tr/app/sadaapex/id6752122867"
           },
