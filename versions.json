@@ -3,17 +3,17 @@
     "mardukfinance": {
       "updatePolicy": {
         "minSupportedVersion": "1.2.23+0",
-        "latestVersion": "1.2.32+0",
+        "latestVersion": "1.2.33+0",
         "forceUpdate": true,
         "platformOverrides": {
           "ios": {
             "minSupportedVersion": "1.0.0+0",
-            "latestVersion": "1.2.32+0",
+            "latestVersion": "1.2.33+0",
             "storeUrl": "https://apps.apple.com/tr/app/sadaapex/id6752122867"
           },
           "android": {
-            "minSupportedVersion": "1.2.32+0",
-            "latestVersion": "1.2.32+0",
+            "minSupportedVersion": "1.2.33+0",
+            "latestVersion": "1.2.33+0",
             "storeUrl": "https://play.google.com/store/apps/details?id=com.mardukfinance.mardukfinance"
           }
         }
