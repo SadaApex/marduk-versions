@@ -2,25 +2,25 @@
   "projects": {
     "mardukfinance": {
       "updatePolicy": {
-        "minSupportedVersion": "1.2.23+0",
-        "latestVersion": "1.2.36+0",
+        "minSupportedVersion": "1.2.38+0",
+        "latestVersion": "1.2.38+0",
         "forceUpdate": true,
         "platformOverrides": {
           "ios": {
-            "minSupportedVersion": "1.0.0+0",
-            "latestVersion": "1.2.36+0",
+            "minSupportedVersion": "1.2.38+0",
+            "latestVersion": "1.2.38+0",
             "storeUrl": "https://apps.apple.com/tr/app/sadaapex/id6752122867"
           },
           "android": {
-            "minSupportedVersion": "1.2.36+0",
-            "latestVersion": "1.2.36+0",
+            "minSupportedVersion": "1.2.38+0",
+            "latestVersion": "1.2.38+0",
             "storeUrl": "https://play.google.com/store/apps/details?id=com.mardukfinance.mardukfinance"
           }
         }
       },
       "releaseNotes": {
-        "tr": "Yeni sürüm yayında! Otomatik Çiz ile SMC çizimleri, Hyperliquid cüzdanı, indikatör alarmı ve birçok iyileştirme seni bekliyor.",
-        "en": "A new version is available! Auto Draw with SMC drawings, Hyperliquid wallet, indicator alerts and many improvements are waiting for you."
+        "tr": "Yeni sürüm yayında! SadaAI, bütün çizimleriyle Otomatik Çiz, oran grafiği ve birçok iyileştirme seni bekliyor.",
+        "en": "A new version is available! SadaAI, Auto Draw with all drawings, ratio charts and many improvements are waiting for you."
       }
     }
   }
